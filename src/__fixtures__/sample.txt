@@ -1,0 +1,5 @@
+Hello World
+
+This is a sample text file for testing the document converter.
+
+It has multiple paragraphs and simple formatting.

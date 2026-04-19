@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>doc2md - Document Converter</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  
+  <div class="circles">
+    <div class="circle circle-1"></div>
+    <div class="circle circle-2"></div>
+    <div class="circle circle-3"></div>
+  </div>
+
+  <div class="glass-panel main-container">
+    <header>
+      <h1>doc2md</h1>
+      <p>Convert your documents to Markdown instantly.</p>
+    </header>
+
+    <main>
+      <div id="drop-zone" class="drop-zone">
+        <div class="drop-zone-content">
+          <svg class="upload-icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 16a4 4 0 01-.88-7.903A5 5 0 1115.9 6L16 6a5 5 0 011 9.9M15 13l-3-3m0 0l-3 3m3-3v12" />
+          </svg>
+          <span class="drop-text">Drag & Drop a file here</span>
+          <span class="drop-subtext">or click to browse</span>
+          <input type="file" id="file-input" class="hidden-input" accept=".pdf,.docx,.html,.htm,.txt,.text,.markdown,.md">
+        </div>
+      </div>
+      
+      <div id="selected-file" class="selected-file hidden">
+        <span id="file-name">filename.docx</span>
+        <button id="cancel-btn" class="cancel-btn">✕</button>
+      </div>
+
+      <button id="convert-btn" class="btn primary-btn" disabled>
+        Start Processing
+      </button>
+
+      <div class="logs-container">
+        <h3>Processing Logs</h3>
+        <div id="logs-terminal" class="terminal">
+          <div class="log-line">Waiting for file...</div>
+        </div>
+      </div>
+
+      <div id="download-container" class="download-container hidden">
+        <p class="success-text">🎉 Conversion Complete!</p>
+        <a id="download-link" class="btn success-btn" href="#" download>Download Output</a>
+      </div>
+    </main>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
